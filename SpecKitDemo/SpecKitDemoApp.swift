@@ -11,7 +11,7 @@ import SwiftUI
 struct SpecKitDemoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MessagesListView()
         }
     }
 }
